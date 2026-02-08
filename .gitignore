@@ -1,0 +1,22 @@
+# Secrets
+*.env
+.env.local
+.env.*.local
+
+# Data files with sensitive info
+data/investor-list-filled.csv
+data/outreach-log-filled.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
